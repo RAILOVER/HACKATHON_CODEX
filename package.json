@@ -1,0 +1,18 @@
+{
+  "name": "donjon-skeleton",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "mcp-server": "npm run build && node mcp-server/dist/src/server.js",
+    "frontend": "npx http-server frontend -p 8080"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "http-server": "^14.1.1",
+    "typescript": "^5.2.2"
+  }
+}
